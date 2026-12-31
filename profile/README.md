@@ -2,10 +2,12 @@
 
 **Private 16-Cloud GPU Infrastructure & Non-Custodial Settlement on Solana Mainnet.**
 
+
 - **Live Platform:** [https://veyoph.fun](https://veyoph.fun)
 - **Core Repository:** [Veyoph/veyoph](https://github.com/Veyoph/veyoph)
 - **OpenAPI 3.1 Spec:** [https://veyoph.fun/api/v1/openapi.json](https://veyoph.fun/api/v1/openapi.json)
 - **X (Updates):** [@Veyoph](https://x.com/Veyoph)
+- **CA:** 5ZjCd3CqSrVVwVdKi7zA6CfNK3CmFWcGGXac3Sgqpump
 
 ## Architecture Highlights
 
